@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>প্রাইভেট গ্যালারি</title>
+    <style>
+        body { font-family: Arial; text-align: center; padding: 50px; background: #f4f4f4; }
+        #photo-content { display: none; }
+        input { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        button { padding: 10px 20px; background: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div id="login-section">
+        <h2>🔒 এই ছবি দেখতে কোডটি দিন</h2>
+        <input type="" id=" placeholder="এখানে কোড লিখুন">
+        <button onclick="checkPass()">দেখুন</button>
+    </div>
+    <div id="photo-content">
+        <h1>🎉 আপনার ছবি</h1>
+        <img src="amar-chhobi.jpg" style="width: 100%; max-width: 500px; border-radius: 10px; border: 5px solid white;">
+    </div>
+    <script>
+        function {
+            var pass = document.getElementById("passInput").value;
+            // পাসওয়ার্ড এখানে '1234' দেওয়া আছে
+            if
+) {
+                document.getElementById("login-section").style.display = "none";
+                document.getElementById("photo-content").style.display = "block";
+            } else { alert("ভুল কোড! আবার চেষ্টা করুন।"); }
+        }
+    </script>
+</body>
+</html>
